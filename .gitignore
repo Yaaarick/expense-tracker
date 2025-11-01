@@ -1,0 +1,15 @@
+# Go
+/bin/
+*.exe
+*.out
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# App data
+data/*.json
